@@ -16,7 +16,16 @@ git submodule update --init --recursive
 hugo server -t hello-friend
 ```
 
-The content is in `content/` and the configuration in `config.toml`. This historical build may require a compatible Hugo version.
+The content is in `content/`, the configuration in `config.toml`, and previously generated HTML in `public/`. The generated homepage identifies Hugo 0.81.0 as its generator, so a compatible historical Hugo release may be required.
+
+## Site layout
+
+| Path | Purpose |
+| --- | --- |
+| [content/](content/) | Original articles and writing |
+| [static/](static/) | Site images and static resources |
+| [themes/hello-friend/](themes/hello-friend/) | Historical theme |
+| [public/](public/) | Checked-in generated website |
 
 ## Original configuration
 
