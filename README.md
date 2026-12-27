@@ -1,32 +1,23 @@
-# riceset.com
+<h1 align="center">riceset.com — Hugo era</h1>
 
-<img width="1562" alt="screenshot" src="https://github.com/riceset/riceset.com/assets/48802655/8c4f7bdd-b1fa-43ac-9e18-0ad93543ef9c">
+<p align="center"><b><i>Historical version of my personal website, built with Hugo.</i></b></p>
 
-## Getting started
+> [!NOTE]
+> The current website is maintained in [riceset.com](https://github.com/riceset/riceset.com) and is available at [riceset.com](https://riceset.com). This repository preserves the previous Hugo implementation.
 
-### Hugo
+## Run the historical site
 
-Install [Hugo](https://gohugo.io/):
-
-```sh
-brew install hugo
-```
-
-Clone the repository:
+Install [Hugo](https://gohugo.io/) and clone the repository with its theme submodule.
 
 ```sh
-git clone https://github.com/riceset/riceset.com && cd riceset.com
-```
-
-finally, start the development server with:
-
-```sh
+git clone https://github.com/riceset/Hugo.git
+cd Hugo
+git submodule update --init --recursive
 hugo server -t hello-friend
 ```
 
-## Mentioned
+The content is in `content/` and the configuration in `config.toml`. This historical build may require a compatible Hugo version.
 
-- [Hugo](https://gohugo.io/)
-- [hello-friend](https://github.com/panr/hugo-theme-hello-friend)
+## Credits
 
-<a href="https://github.com/riceset/"><img align='right' src='https://user-images.githubusercontent.com/48802655/121792636-fee3ac80-cbcd-11eb-8023-8b2a2d34f0b9.png' width='60'></a>
+Static site generator: [Hugo](https://gohugo.io/). Theme: [hello-friend](https://github.com/panr/hugo-theme-hello-friend).
