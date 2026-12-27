@@ -18,6 +18,24 @@ hugo server -t hello-friend
 
 The content is in `content/` and the configuration in `config.toml`. This historical build may require a compatible Hugo version.
 
+## Original configuration
+
+Excerpt from [config.toml](config.toml), showing the actual theme and content settings of the historical site:
+
+```toml
+baseURL = "https://riceset.com/"
+languageCode = "en-us"
+theme = "hello-friend"
+
+[params]
+  contentTypeName = "articles"
+  defaultTheme = "light"
+  showMenuItems = 2
+  showReadingTime = false
+```
+
+The checked-in [generated homepage](public/index.html) and [articles](content/articles/) preserve the earlier site. The old screenshot attachment is no longer available, so it has not been replaced with an image of the current website.
+
 ## Credits
 
 Static site generator: [Hugo](https://gohugo.io/). Theme: [hello-friend](https://github.com/panr/hugo-theme-hello-friend).
